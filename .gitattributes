@@ -1,0 +1,2 @@
+go1.27.4.linux-amd64.tar.gz filter=lfs diff=lfs merge=lfs -text
+google-chrome-stable_current_amd64.deb filter=lfs diff=lfs merge=lfs -text
